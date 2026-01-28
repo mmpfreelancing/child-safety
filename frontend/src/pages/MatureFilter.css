@@ -1,0 +1,72 @@
+.mature-page {
+  padding: 30px;
+  font-family: "Segoe UI", sans-serif;
+  max-width: 750px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  margin-bottom: 22px;
+}
+
+.card h4 {
+  margin-bottom: 14px;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+.age-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* CURVE */
+.curve {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.level {
+  flex: 1;
+  margin: 0 4px;
+  padding: 14px 8px;
+  text-align: center;
+  font-size: 13px;
+  border-radius: 12px;
+  background: #f1f3f5;
+  color: #868e96;
+  transition: all 0.3s ease;
+}
+
+.level.active {
+  background: linear-gradient(135deg, #6366f1, #22c55e);
+  color: #ffffff;
+  font-weight: 700;
+  transform: translateY(-4px);
+}
+
+/* EXPLANATION */
+.explanation {
+  background: #f8fafc;
+  border-left: 5px solid #6366f1;
+}
+
+.status {
+  background: #e7f5ff;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 14px;
+}

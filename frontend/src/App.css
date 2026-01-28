@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chat-card {
+  background: white;
+  width: 350px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.chat-card h2 {
+  margin-bottom: 20px;
+}
+
+.chat-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.chat-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #667eea;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.chat-card button:hover {
+  background-color: #5a67d8;
+}
+
+.chat-card button:disabled {
+  background-color: #aaa;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+}
+
+/* Color coding based on risk */
+.result.safe {
+  background-color: #38a169;
+}
+
+.result.bullying {
+  background-color: #dd6b20;
+}
+
+.result.sexual {
+  background-color: #e53e3e;
+}
+.chat-response {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.bubble {
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  max-width: 90%;
+  font-size: 14px;
+}
+
+.bubble.user {
+  background-color: #edf2f7;
+  align-self: flex-end;
+}
+
+.bubble.ai {
+  color: white;
+}
+
+/* AI response colors */
+.bubble.ai.safe {
+  background-color: #38a169;
+}
+
+.bubble.ai.bullying {
+  background-color: #dd6b20;
+}
+
+.bubble.ai.sexual {
+  background-color: #e53e3e;
+}

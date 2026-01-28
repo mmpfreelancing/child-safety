@@ -1,0 +1,82 @@
+.age-page {
+  padding: 30px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.age-page h2 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+.age-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.age-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.age-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.age-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.icon {
+  font-size: 26px;
+}
+
+.type {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #e7f5ff;
+  color: #1c7ed6;
+  font-weight: 600;
+}
+
+.age-card h4 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.meta {
+  font-size: 13px;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+.reason {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.reason span {
+  font-weight: 600;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #16a34a;
+}
